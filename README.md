@@ -199,10 +199,3 @@ RESULTS: 38 PASSED, 0 FAILED.
 4. **REST API**: Decouple business logic behind a C++ REST API (e.g., Crow or Pistache) with role-based auth.
 
 ---
-
-## 8. Resume Entry Template
-
-> **EventFlow | C++17, STL, OOP, CMake, CSV File Persistence**  
-> * Engineered an end-to-end college event management and registration system in C++17 featuring event scheduling, attendee registration with duplicate prevention, capacity enforcement, and expense tracking.  
-> * Designed a layered architecture separating domain models, service business logic, and atomic CSV storage with quotation-safe tokenization.  
-> * Developed an automated unit test suite with 100% pass rate validating business invariants, boundary conditions, and financial arithmetic.
