@@ -1,0 +1,4 @@
+id,title,date,venue,capacity,registration_fee,status,created_by
+1001,TechFest 2027,2027-02-18,University Auditorium,250,50.00,Active,admin
+1002,AI & Robotics Hackathon,2027-03-05,Tech Park Lab 3,100,100.00,Active,organizer1
+1003,Web3 & Cloud Summit,2027-04-12,Seminar Hall A,150,0.00,Active,admin

@@ -1,0 +1,4 @@
+id,username,password_hash,name,email,role,created_at
+1,admin,62df1e53063ba116a0f6bd0b6e2201560aeb08144abaa1f0d4b8f7fbcf39f7b7,Prof. Sharma (Admin),admin@college.edu,organizer,2026-11-27
+2,organizer1,04b1539f8c15ff1dc891267e30ffebd448c69e2177596205d8aa019bcffa1760,Aditi Sharma,aditi@college.edu,organizer,2026-11-27
+3,student1,04b1539f8c15ff1dc891267e30ffebd448c69e2177596205d8aa019bcffa1760,Rahul Verma,rahul@example.com,attendee,2026-11-27

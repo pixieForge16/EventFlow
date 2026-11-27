@@ -1,0 +1,4 @@
+id,event_id,category,description,amount,expense_date
+8001,1001,Logistics,Audio-Visual equipment rental,1500.00,2027-02-18
+8002,1001,Catering,Refreshments and tea,850.00,2027-02-18
+8003,1002,Prizes,Winner gift certificates,5000.00,2027-03-05
